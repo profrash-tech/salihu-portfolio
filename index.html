@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Salihu Abdulrasheed Itopa — Scientific Officer, mathematical modelling researcher, and emerging health data scientist.">
+<meta name="author" content="Salihu Abdulrasheed Itopa">
+<meta name="theme-color" content="#10243a">
+<title>Salihu Abdulrasheed Itopa | Scientific Officer & Researcher</title>
+<style>
+:root{--navy:#10243a;--blue:#1d5278;--teal:#18a5a0;--ink:#182534;--muted:#647487;--paper:#f4f7fa;--white:#fff;--line:#dce5ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.65;background:var(--paper)}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(16,36,58,.97);color:white;box-shadow:0 3px 16px #07182722}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{font-weight:750;letter-spacing:.2px}.brand span{color:#6ed7d0}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:.9rem}nav a{color:#e3edf5}nav a:hover{color:#70ddd5}
+.hero{background:linear-gradient(125deg,#10243a 0%,#174665 68%,#167d83 100%);color:white;padding:92px 0 84px}
+.hero-grid{display:grid;grid-template-columns:1.55fr .8fr;gap:55px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.78rem;color:#85e0d9;font-weight:700}
+h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.08;margin:15px 0 20px;letter-spacing:-1.7px}.hero p{font-size:1.12rem;color:#e0edf4;max-width:690px}
+.role{font-weight:650;color:#a8e9e3}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 19px;border-radius:7px;font-weight:700;background:#71d8d0;color:#10243a}.btn.outline{background:transparent;border:1px solid #b9d6e4;color:white}
+.profile-box{border:1px solid #ffffff44;border-radius:18px;padding:28px;background:#ffffff12;text-align:center}.avatar{width:130px;height:130px;border-radius:50%;margin:0 auto 15px;background:linear-gradient(135deg,#d8e7ef,#8fc9c8);display:grid;place-items:center;color:#12344b;font-size:2.8rem;font-weight:800}.profile-box strong{display:block;font-size:1.1rem}.profile-box small{color:#d7e8ef}
+section{padding:76px 0}.section-head{max-width:720px;margin-bottom:32px}.kicker{color:#138c8b;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:.76rem}h2{font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.2;color:var(--navy);margin:8px 0 12px;letter-spacing:-.7px}.lead{color:var(--muted);font-size:1.05rem}
+.profile-photo {
+    width: 250px;
+    height: 250px;
+    border-radius: 70%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0 auto 15px;
+    border: 3px solid #ffffff;
+}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:12px;padding:23px;box-shadow:0 7px 24px #16344b08}.card h3{margin:0 0 8px;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted)}.tag{display:inline-block;background:#e7f5f4;color:#147875;padding:4px 9px;border-radius:30px;font-size:.75rem;font-weight:700;margin:0 5px 7px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:28px}.timeline{border-left:2px solid #b8d8dc;padding-left:22px}.item{position:relative;margin:0 0 24px}.item:before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:3px solid var(--paper)}.item h3{margin:0;color:var(--navy)}.item .date{font-size:.86rem;color:#148a88;font-weight:700}.item p{margin:5px 0;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.skill{padding:9px 13px;background:white;border:1px solid var(--line);border-radius:7px;color:#29435a;font-size:.92rem}
+.project{border-top:3px solid var(--teal)}.project .status{font-size:.76rem;color:#147875;font-weight:800;text-transform:uppercase;letter-spacing:.8px}
+.band{background:#e8f0f5}.vision{background:var(--navy);color:white}.vision h2{color:white}.vision p{color:#d9e5ed;max-width:850px;font-size:1.08rem}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}.contact-links a{display:inline-block;margin:7px 8px 7px 0;padding:9px 13px;border:1px solid var(--line);border-radius:7px;background:white;color:#194765;font-weight:650}
+footer{background:#0b1b2b;color:#c8d7e1;padding:24px 0;font-size:.88rem}
+.note{font-size:.86rem;color:var(--muted);background:#fff8e8;border-left:3px solid #d7a642;padding:12px 15px;border-radius:4px}
+@media(max-width:800px){.hero-grid,.split,.contact-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.profile-box{max-width:360px}.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.hero{padding:65px 0}.nav{padding:12px 0}nav{font-size:.82rem}section{padding:55px 0}}
+</style>
+</head>
+<body>
+    <header><div class="wrap nav"><a class="brand" href="#home">SALIHU <span>ABDULRASHEED ITOPA</span></a><nav>
+<a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#presentations">Presentations</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Scientific Officer · Researcher · Nigeria</div>
+<h1>Advancing health research through mathematical modelling and data science.</h1>
+<p>I am <strong>Salihu Abdulrasheed Itopa</strong>, a Scientific Officer in Research and Development at Federal University Teaching Hospital, Lafia. My interests connect mathematical epidemiology, biostatistics, computational methods and health data science.</p>
+<div class="role">Mathematical Modelling | Epidemiology | Health Data Analytics</div>
+<div class="actions">
+    <a class="btn" href="#research">Explore my research</a>
+
+    <a class="btn outline"
+       href="documents/Salihu_Abdulrasheed_Itopa_Academic_CV.pdf"
+       target="_blank"
+       rel="noopener noreferrer">
+       Download CV
+    </a>
+
+    <a class="btn outline" href="#contact">Contact me</a>
+</div>
+</div><aside class="profile-box">
+<img src="images/profile.jpeg" alt="Salihu Abdulrasheed Itopa" class="profile-photo">
+<strong>Salihu Abdulrasheed Itopa</strong>
+<small>Scientific Officer<br>Research & Development<br>FUTH, Lafia, Nigeria</small>
+</aside></div></section>
+
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">Professional profile</div><h2>About me</h2><p class="lead">A mathematical and analytical approach to questions in public health and healthcare research.</p></div>
+<p>I am a mathematics graduate and Scientific Officer with a developing research profile in mathematical modelling, epidemiology, biostatistics and health data analytics. My work and research interests focus on using quantitative and computational approaches to understand infectious disease transmission, assess intervention strategies and analyse healthcare data.</p>
+<p>I am particularly interested in combining mechanistic models, network-based stochastic methods, statistical analysis and machine learning to generate evidence relevant to public health challenges in Nigeria and across Africa. My long-term ambition is to contribute to research, university teaching and the advancement of disease modelling and health data science.</p></div></section>
+
+<section class="band" id="education"><div class="wrap"><div class="section-head"><div class="kicker">Academic background</div><h2>Education</h2></div><div class="timeline">
+<div class="item"><div class="date">Ongoing</div><h3>MSc Applied Mathematics</h3><p>Research focus: Mathematical Modelling.</p><p><strong>Thesis:</strong> “A Hybrid Deterministic and Network-Stochastic Modeling Approach for Mpox Transmission Dynamics and Targeted Intervention Strategies in Lafia, Nasarawa State”.</p></div>
+<div class="item"><div class="date">2026 · status to be updated</div><h3>Postgraduate Diploma in Health Statistics and Data Analytics</h3><p>Department of Epidemiology and Community Medicine, Federal University of Lafia.</p><p>Project: “Waiting Time and Patient Satisfaction among Adult Outpatients at Federal University Teaching Hospital, Lafia”. Coursework and project submission were completed; update the award/defence status when confirmed.</p></div>
+<div class="item"><div class="date">2015–2021</div><h3>BSc Mathematics</h3><p>Federal University of Lafia, Nigeria.</p><p>Undergraduate thesis: “Global Stability of Disease-Free and Endemic Equilibrium States on a Modified COVID-19 Model in Nigeria”.</p></div>
+</div></div></section>
+
+<section id="research"><div class="wrap"><div class="section-head"><div class="kicker">Research portfolio</div><h2>Research interests and projects</h2><p class="lead">A growing body of work at the intersection of mathematical sciences and public health.</p></div>
+<div class="grid">
+<article class="card project"><div class="status">Current MSc research</div><h3>Mpox transmission dynamics in Lafia</h3><p>A hybrid deterministic and network-stochastic modelling approach to investigate Mpox transmission dynamics and targeted intervention strategies in Lafia, Nasarawa State.</p></article>
+<article class="card project"><div class="status">Research presentation</div><h3>Lassa fever modelling and machine learning</h3><p>Research presentation involving rodent–human transmission dynamics and hospital-associated transmission, alongside machine-learning analysis. Reported model metrics should be interpreted in the context of the underlying study.</p></article>
+<article class="card project"><div class="status">Collaborative research</div><h3>Integrated malaria control strategies</h3><p>Mathematical modelling of intervention strategies including insecticide-treated nets, indoor residual spraying, seasonal malaria chemoprevention, diagnosis and treatment.</p></article>
+<article class="card project"><div class="status">Academic research</div><h3>COVID-19 mathematical modelling</h3><p>Undergraduate work on a modified COVID-19 model in Nigeria, examining disease-free and endemic equilibria and their local and global stability.</p></article>
+<article class="card project"><div class="status">Health services research</div><h3>Outpatient waiting time and satisfaction</h3><p>Hospital-based statistical research examining outpatient waiting time and patient satisfaction at Federal University Teaching Hospital, Lafia.</p></article>
+<article class="card project"><div class="status">Research interest</div><h3>Typhoid fever mathematical modelling</h3><p>Interest and research engagement in modelling typhoid transmission dynamics, equilibrium analysis and public health control questions.</p></article>
+</div></div></section>
+
+<section class="band" id="publications">
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">Scholarly contributions</div>
+<h2>Journal publications</h2>
+<p class="lead">Peer-reviewed research contributions in mathematical modelling and public health.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="status">2022 · Journal article</div>
+<h3>Analysis of a Modified Covid-19 Model in Nigeria and Approximations Using Differential Transformation Method</h3>
+<p><strong>Authors:</strong> Attah Francis, Ayuba Solomon Akyenyi and Abdulrasheed Salihu Itopa.</p>
+<p><em>Dutse Journal of Pure and Applied Sciences</em>, 8(2b), 170–183.</p>
+<a href="https://doi.org/10.4314/dujopas.v8i2b.17" target="_blank" rel="noopener">View publication ↗</a>
+</div>
+
+<div class="card">
+<div class="status">2026 · Journal article</div>
+<h3>A Mathematical Modeling of the Dynamics of Typhoid Fever</h3>
+<p><strong>Authors:</strong> Yalwa Mohammed Maaji, Collins Emmanuel Akpan, Atanyi Yusuf Emmanuel, Akpan Emma Collins and Abdulrasheed Itopa Salihu.</p>
+<p><em>FULafia Journal of Science and Technology</em>, 10(1), 148–155.</p>
+<a href="https://doi.org/10.62050/fjst2026.v10n1.719" target="_blank" rel="noopener">View publication ↗</a>
+</div>
+
+<div class="card">
+<div class="status">2026 · Journal article</div>
+<h3>Prevalence of Typhoid Fever among Admitted Patients of Federal University of Lafia Teaching Hospital, Lafia, Nasarawa State: A Retrospective Observational Study</h3>
+<p><strong>Authors:</strong> Ibrahim Garba Bassi, Collins Emmanuel Akpan, Ibrahim Musa Saleh, Olukayode Orole and Itopa Salihu Abdulrasheed.</p>
+<p><em>Lafia Journal of Scientific and Industrial Research</em>, pp. 226–232.</p>
+<p>Published: 29 April 2026.</p>
+<a href="https://www.researchgate.net/profile/" target="_blank" rel="noopener">ResearchGate ↗</a>
+</div>
+
+</div>
+</div>
+</section>
+<section id="presentations">
+<div class="wrap">
+
+<div class="section-head">
+<div class="kicker">Academic contributions</div>
+<h2>Conference presentations</h2>
+<p class="lead">Research findings shared through scientific conferences and academic platforms.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<div class="status">Oral presentation · 2026</div>
+<h3>A Multi-Scale Mathematical and Machine Learning Framework for Lassa Fever Dynamics: Predicting and Mitigating Outbreaks in Nasarawa State</h3>
+<p><strong>Conference:</strong> FUTHLASCO 2026</p>
+<p><strong>Presentation type:</strong> Oral research presentation</p>
+<p><strong>Certificate reference:</strong> FUTLASC/2026/035</p>
+</div>
+
+</div>
+</div>
+</section>
+<section class="band"><div class="wrap"><div class="section-head"><div class="kicker">Research direction</div><h2>Areas of interest</h2></div><div class="grid">
+<div class="card"><h3>Mathematical epidemiology</h3><p>Infectious disease dynamics, compartmental models, equilibrium and stability analysis.</p></div>
+<div class="card"><h3>Network and stochastic modelling</h3><p>Contact structures, stochastic transmission processes and targeted interventions.</p></div>
+<div class="card"><h3>Biomedical data science</h3><p>Statistical learning, predictive modelling and computational analysis of health data.</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap"><div class="section-head"><div class="kicker">Methods and tools</div><h2>Technical skills</h2><p class="lead">Tools and methods used or currently being developed through research and professional training.</p></div>
+<h3>Programming and computing</h3><div class="skills"><span class="skill">R</span><span class="skill">Python</span><span class="skill">SQL</span><span class="skill">MATLAB</span><span class="skill">Maple</span></div>
+<h3>Data analysis and visualisation</h3><div class="skills"><span class="skill">Microsoft Excel</span><span class="skill">Power BI</span><span class="skill">Data cleaning</span><span class="skill">Exploratory data analysis</span><span class="skill">Regression analysis</span><span class="skill">Survival analysis</span></div>
+<h3>Research methods</h3><div class="skills"><span class="skill">Mathematical modelling</span><span class="skill">Epidemiological modelling</span><span class="skill">Biostatistics</span><span class="skill">Machine learning</span><span class="skill">Numerical methods</span><span class="skill">LaTeX</span><span class="skill">Scientific reporting</span></div></div></section>
+
+<section class="band" id="experience"><div class="wrap"><div class="section-head"><div class="kicker">Professional development</div><h2>Experience and training</h2></div><div class="grid">
+<div class="card"><h3>Scientific Officer</h3><p><strong>Research and Development Unit</strong><br>Federal University Teaching Hospital, Lafia, Nigeria.</p><p>Engagement in research development, health data analysis and multidisciplinary scientific activities.</p></div>
+<div class="card"><h3>CIDRE training, Abuja</h3><p>Training areas included immunisation data analysis, epidemiology, biostatistics, DHIS2, Python, Excel, Power Query, predictive modelling and scientific communication.</p></div>
+<div class="card"><h3>ICAMMDA, FUOYE</h3><p>Advanced training covering machine learning in epidemiology, mechanistic mathematical modelling and time-series analysis.</p></div>
+<div class="card"><h3>FUTH-sponsored training</h3><p>Online training in R programming, data science and disease modelling.</p></div>
+<div class="card"><h3>FUTHLASCO 2026</h3><p>Oral scientific presentation on Lassa fever mathematical and machine-learning modelling. Certificate reference: FUTLASC/2026/035.</p></div>
+<div class="card"><h3>Research collaboration</h3><p>Collaborative engagement in mathematical modelling, health data analysis and applied public health research.</p></div>
+<div class="card">
+<h3>Python for Health Informatics</h3>
+<p><strong>BioMetrics & HealthData Hub</strong></p>
+<p>Completed: 8 December 2026</p>
+<p>Training covered Python programming, exploratory data analysis, statistical reasoning, feature engineering, statistical modelling and supervised machine learning for regression and classification.</p>
+<p><strong>Certificate ID:</strong> BMHH-PHI-2026-001</p>
+</div>
+</div></div></section>
+
+<section class="vision"><div class="wrap"><div class="kicker">Long-term direction</div><h2>Research vision</h2><p>My goal is to contribute to the development and application of mathematical and computational methods for infectious disease research and healthcare decision-making. I aim to deepen my expertise in mathematical epidemiology, network-stochastic modelling and biomedical data science, while building research collaborations and contributing to scientific publications, teaching and public health practice.</p></div></section>
+
+<section id="certifications">
+<div class="wrap">
+<div class="section-head">
+<div class="kicker">Professional development</div>
+<h2>Certifications and professional training</h2>
+<p class="lead">Selected certificates demonstrating my professional training and continuing development.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h3>Python for Health Informatics</h3>
+<p>BioMetrics & HealthData Hub · 2026</p>
+<a href="certificates/BMHH_Certificate_Salihu_Abdulrasheed_Itopa.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card">
+<h3>ICAMMDA Training</h3>
+<p>4th ICAMMDA</p>
+<a href="certificates/4TH_ICAMMDA_Abdulrasheed%20Itopa%20Salihu.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card">
+<h3>INTRODUCTION TO DATA
+MANAGEMENT FOR CLINICAL
+RESEARCH STUDIES</h3>
+<a href="certificates/Certificate_DataManagement.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+<div class="card">
+<h3>CIDRE Training</h3>
+<p>Centre for Infectious Disease Research and Evaluation</p>
+<a href="certificates/CIDRECertificate.pdf" target="_blank">View Certificate ↗</a>
+</div>
+
+</div>
+</div>
+</section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Connect</div><h2>Contact and academic profiles</h2><p class="lead">For research collaboration, academic enquiries and professional opportunities.</p></div>
+
+<div class="contact-grid">
+<div class="card">
+<h3>Professional contact</h3>
+<p>Federal University Teaching Hospital, Lafia<br>Nasarawa State, Nigeria</p>
+<p>Email: <a href="mailto:profrash123@gmail.com">profrash123@gmail.com</a></p>
+<p>Phone: <a href="tel:+2348167825162">+234 816 782 5162</a></p>
+</div>
+
+<div class="card contact-links">
+<h3>Academic and professional profiles</h3>
+<a href="https://www.linkedin.com/in/salihu-abdulrasheed-2486902a3" target="_blank" rel="noopener">LinkedIn ↗</a>
+<a href="https://orcid.org/0000-0002-0183-0220" target="_blank" rel="noopener">ORCID ↗</a>
+<a href="https://scholar.google.com/citations?hl=en&user=ma-sytwAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
+<a href="https://github.com/profrash-tech" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+</div></div></section>
+<footer class="site-footer">
+    <div class="wrap">
+        <p>
+            &copy; <span id="year"></span>
+            Salihu Abdulrasheed Itopa.
+            All rights reserved.
+        </p>
+        <p>
+            Applied Mathematics | Mathematical Modelling |
+            Epidemiology | Health Data Science
+        </p>
+        <a href="#home">Back to top ↑</a>
+    </div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
